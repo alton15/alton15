@@ -40,7 +40,6 @@ Backend engineer with 5+ years of experience designing **event-driven systems** 
 | [**oncall-bot-v2**](https://github.com/alton15/oncall-bot-v2) | LangGraph-based oncall assistant with RAG. Multi-agent pipeline analyzing Slack messages against Jira/Confluence context and source code |
 | [**oncall-bot**](https://github.com/alton15/oncall-bot) | Slack oncall bot using Claude Code CLI as sub-agent orchestrator. 4-stage pipeline with git worktree-based code analysis |
 | [**atlassian-mcp-server**](https://github.com/alton15/atlassian-mcp-server) | MCP server exposing 7 Jira/Confluence tools for Claude Desktop and Claude Code |
-| [**binance-futures-bot**](https://github.com/alton15/binance-futures-bot) | Binance USDT-M futures trading bot. 8-indicator weighted voting, 4 profiles, 10-gate risk management, WebSocket scalping |
 
 ## Links
 
