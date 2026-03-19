@@ -36,6 +36,7 @@ Backend engineer with 5+ years of experience designing **event-driven systems** 
 
 | Project | Description |
 |---------|-------------|
+| [**recsys-pipeline**](https://github.com/alton15/recsys-pipeline) | Production-grade recommendation system pipeline for 50M DAU commerce. 4-Plane architecture with 3-Tier serving (CDN → Cache → GPU), runs locally with docker-compose, scales to 500K RPS on K8s |
 | [**event-pipeline-starter**](https://github.com/alton15/event-pipeline-starter) | Production-grade event-driven pipeline patterns with RabbitMQ — publisher confirms, DLQ retry, per-entity locking, priority dispatch |
 | [**oncall-bot-v2**](https://github.com/alton15/oncall-bot-v2) | LangGraph-based oncall assistant with RAG. Multi-agent pipeline analyzing Slack messages against Jira/Confluence context and source code |
 | [**oncall-bot**](https://github.com/alton15/oncall-bot) | Slack oncall bot using Claude Code CLI as sub-agent orchestrator. 4-stage pipeline with git worktree-based code analysis |
